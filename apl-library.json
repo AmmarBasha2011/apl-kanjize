@@ -1,0 +1,20 @@
+{
+  "name": "kanjize",
+  "package": "kanjize",
+  "version": "1.0.0",
+  "title": "مكتبة kanjize — مكتبة kanjize للغة APL للغة APL",
+  "description": "مكتبة kanjize للغة APL. كلمات عربية للغة APL تلف حزمة kanjize.",
+  "entry": "kanjize_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kanjize"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kanjize"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kanjize"
+}
