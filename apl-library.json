@@ -3,7 +3,7 @@
  "package": "kanjize",
  "version": "1.0.0",
  "title": "مكتبة kanjize للغة APL",
- "description": "مكتبة kanjize للغة APL. كلمات عربية للغة APL تلف حزمة kanjize.",
+ "description": "التحويل بين أرقام الكانجي والأعداد بأسماء عربية: القراءة والكتابة.",
  "entry": "kanjize_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
